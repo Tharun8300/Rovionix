@@ -1,0 +1,63 @@
+/* Shared navigation and editorial pages */
+header.rx-header{position:relative;top:auto;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px max(5vw,22px);background:#fff;border-bottom:1px solid #dce5f0;box-shadow:none}
+.rx-header *,.rx-page *,.rx-home-strip *,.rx-dialog *{box-sizing:border-box}
+.rx-brand{display:inline-flex;align-items:center;gap:10px;color:#071b3e!important;text-decoration:none;font:800 20px/1.1 system-ui,sans-serif;letter-spacing:1.4px;white-space:nowrap}
+.rx-brand img{width:43px;height:43px;object-fit:contain;border:1px solid #dce5f0;border-radius:12px}
+.rx-brand small{display:block;margin-top:4px;color:#526783;font:600 9px/1.2 system-ui,sans-serif;letter-spacing:1.6px}
+.rx-links{display:flex;align-items:center;gap:clamp(10px,1.6vw,25px)}
+.rx-links a,.rx-home-strip a{color:#173352;text-decoration:none;font:600 14px/1.3 system-ui,sans-serif}
+.rx-links a[aria-current=page],.rx-links a:hover,.rx-home-strip a:hover{color:#006bd6}
+.rx-search,.rx-menu,.rx-sector-tabs button,.rx-filters button{font:600 14px/1.2 system-ui,sans-serif;cursor:pointer}
+.rx-search,.rx-menu{border:1px solid #c7d6e7;background:white;color:#173352;border-radius:9px;padding:9px 13px}
+.rx-menu{display:none}
+.rx-cta,.rx-links .rx-cta{display:inline-flex;align-items:center;justify-content:center;background:#075bd8;color:white!important;text-decoration:none;border-radius:10px;padding:13px 19px;font:700 14px/1.3 system-ui,sans-serif}
+.rx-cta:hover{background:#0345a7}
+.rx-home-strip{display:flex;align-items:center;gap:20px;padding:9px max(5vw,22px);background:#092348;color:#e4efff;font:500 13px system-ui,sans-serif}
+.rx-home-strip a,.rx-home-strip .rx-search{color:#fff}
+.rx-home-strip .rx-search{background:transparent;border-color:#7892b3;padding:5px 10px}
+.rx-home-strip span{color:#a8c4e6}
+body.rx-page{margin:0;background:#f5f8fc;color:#102745;font:16px/1.65 system-ui,sans-serif}
+.rx-page .rx-wrap{width:min(1160px,90%);margin:auto}
+.rx-page .rx-hero{position:relative;overflow:hidden;background:linear-gradient(115deg,#061831 0%,#0b315e 62%,#075da8 100%);color:#fff;padding:clamp(55px,8vw,105px) 0}
+.rx-hero .rx-wrap{position:relative;z-index:1}
+.rx-eyebrow{display:block;color:#0967ce;font:700 12px/1.4 system-ui,sans-serif;letter-spacing:2px;text-transform:uppercase}
+.rx-hero .rx-eyebrow{color:#79caff}
+.rx-hero h1{max-width:760px;font:750 clamp(38px,6vw,78px)/1.06 system-ui,sans-serif;letter-spacing:-.055em;margin:16px 0 18px}
+.rx-hero p{max-width:610px;color:#d1e5fc;font-size:clamp(16px,2vw,21px);margin:0}
+.rx-art{position:absolute;right:-30px;top:5%;width:32%;height:90%;opacity:.34;transform:rotate(-13deg);pointer-events:none}
+.rx-art i{position:absolute;inset:12%;border:1px solid #8bdbff;border-radius:28px;transform:rotate(15deg)}
+.rx-art i:nth-child(2){inset:23%;transform:rotate(35deg)}
+.rx-art i:nth-child(3){inset:34%;background:#38adff;transform:rotate(55deg)}
+.rx-section{padding:clamp(38px,6vw,80px) 0}
+.rx-heading h2,.rx-article h2{font:750 clamp(28px,4vw,48px)/1.15 system-ui,sans-serif;letter-spacing:-.04em;margin:9px 0;color:#102745}
+.rx-heading p{color:#506782;margin:7px 0 20px}
+.rx-sector-tabs,.rx-filters{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
+.rx-sector-tabs button,.rx-filters button{background:#fff;color:#244361;border:1px solid #c9d8e9;border-radius:30px;padding:11px 16px}
+.rx-sector-tabs button[aria-pressed=true],.rx-filters button[aria-pressed=true]{background:#0b4fa8;border-color:#0b4fa8;color:#fff}
+.rx-panel,.rx-card,.rx-career-grid .rx-card-body{background:white;border:1px solid #d8e3ef;border-radius:18px;box-shadow:0 8px 28px #0923480a}
+.rx-panel{padding:clamp(22px,4vw,44px);margin:15px 0}
+.rx-panel h3,.rx-card h3,.rx-career-grid h3{font:700 clamp(22px,3vw,32px)/1.2 system-ui,sans-serif;letter-spacing:-.03em;margin:10px 0}
+.rx-panel p,.rx-card p,.rx-career-grid p,.rx-article p{color:#49627c;max-width:760px}
+.rx-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.rx-card{overflow:hidden}
+.rx-card[hidden]{display:none}
+.rx-card-body{padding:22px}
+.rx-card a,.rx-article>a,.rx-footer a{color:#075bd8;font-weight:700;text-decoration:none}
+.rx-card-art{height:130px;display:flex;align-items:end;justify-content:end;padding:14px;color:#fff;background:repeating-linear-gradient(135deg,#0754ac 0 18px,#126bc7 18px 36px);font:700 20px system-ui}
+.rx-art-1{background:repeating-linear-gradient(45deg,#073569 0 20px,#125394 20px 40px)}
+.rx-art-2{background:repeating-linear-gradient(110deg,#08769b 0 22px,#0d8eb7 22px 44px)}
+.rx-career-grid{margin-top:22px}
+.rx-article{max-width:800px!important}
+.rx-footer{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;padding:26px 5%;background:#071b36;color:#c9d9eb;font:500 13px system-ui,sans-serif}
+.rx-footer a{color:#c9d9eb}
+.rx-dialog{width:min(570px,92vw);max-height:80vh;border:1px solid #c7d6e7;border-radius:18px;padding:24px;color:#102745;background:white;font:15px/1.5 system-ui,sans-serif}
+.rx-dialog::backdrop{background:#061831aa}
+.rx-dialog-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.rx-dialog h2{margin:0;font-size:23px}
+.rx-dialog input{width:100%;padding:12px;margin:15px 0;border:1px solid #b5c9df;border-radius:8px;font:inherit}
+.rx-dialog button{cursor:pointer}
+.rx-results{list-style:none;margin:0;padding:0}
+.rx-results a{display:block;padding:10px 4px;border-bottom:1px solid #e0e8f2;color:#0754ac;text-decoration:none}
+.rx-page :focus-visible,.rx-header :focus-visible,.rx-home-strip :focus-visible,.rx-dialog :focus-visible{outline:3px solid #1594f1;outline-offset:3px}
+@media(max-width:900px){.rx-menu{display:block}.rx-header{flex-wrap:wrap}.rx-links{display:none;flex-basis:100%;align-items:stretch;flex-direction:column;gap:0}.rx-links.rx-open{display:flex}.rx-links a,.rx-links button{padding:12px}.rx-links .rx-cta{margin-top:8px}.rx-grid{grid-template-columns:1fr 1fr}.rx-art{opacity:.15}}
+@media(max-width:560px){.rx-grid{grid-template-columns:1fr}.rx-home-strip{gap:12px;flex-wrap:wrap}.rx-home-strip span{display:none}.rx-hero h1{font-size:40px}}
