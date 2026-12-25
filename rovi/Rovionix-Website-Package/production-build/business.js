@@ -42,6 +42,10 @@
   const message=document.querySelector('#contact-form textarea[name=message]');
   if (topic && message && !message.value) message.value='I would like to enquire about '+topic+'.\n';
   const pages=[
+    ['Website design','/website-design','How it works ROVIONIX'],
+    ['Website development','/website-development','How it works ROVIONIX'],
+    ['Website hosting','/website-hosting','How it works ROVIONIX'],
+    ['Ongoing support','/ongoing-support','How it works ROVIONIX'],
     ['Home','/','ROVIONIX IT solutions website design development hosting'],
     ['Services','/services','Website design development hosting support'],
     ['Industries','/industries','Retail education training professional services manufacturing B2B'],
