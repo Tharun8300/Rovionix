@@ -12,7 +12,13 @@ module.exports = async function contact(req, res) {
   const port = Number(SMTP_PORT || 465);
   const transport = nodemailer.createTransport({ host: SMTP_HOST, port, secure: port === 465, auth: { user: SMTP_USER, pass: SMTP_PASS } });
   try {
-    await transport.sendMail({ from: SMTP_FROM || SMTP_USER, to: 'contact@rovionix.in', replyTo: email.trim(), subject: 'New ROVIONIX website enquiry', text: 'Name: ' + name.trim() + '\nEmail: ' + email.trim() + '\n\n' + message.trim() });
+    await transport.sendMail({
+      from: SMTP_FROM || SMTP_USER,
+      to: 'contact@rovionix.in',
+      replyTo: email.trim(),
+      subject: 'New ROVIONIX website enquiry',
+      text: 'Name: ' + name.trim() + '\nEmail: ' + email.trim() + '\n\n' + message.trim()
+    });
     return res.status(200).json({ ok: true });
   } catch {
     return res.status(502).json({ error: 'Unable to deliver message' });
