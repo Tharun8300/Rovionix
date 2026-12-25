@@ -1,11 +1,23 @@
 (() => {
+  document.documentElement.classList.add('rx-js');
   const menu = document.querySelector('.rx-menu');
   const links = document.querySelector('.rx-links');
   if (menu && links) {
+    const closeMenu = () => {
+      links.classList.remove('rx-open');
+      menu.setAttribute('aria-expanded','false');
+    };
     menu.addEventListener('click', () => {
       const open = links.classList.toggle('rx-open');
       menu.setAttribute('aria-expanded', String(open));
     });
+    links.addEventListener('click', e => { if(e.target.closest('a')) closeMenu(); });
+    document.addEventListener('keydown', e => {
+      if(e.key==='Escape' && links.classList.contains('rx-open')){
+        closeMenu(); menu.focus();
+      }
+    });
+    window.matchMedia('(min-width:901px)').addEventListener('change', e => {if(e.matches) closeMenu();});
   }
   const sectors = [
     ['Retail & commerce','A clearer digital storefront','Present products, opening hours and enquiries in one easy-to-use place. A mobile-friendly site helps customers find your business and take the next step.'],
@@ -43,6 +55,7 @@
   ];
   const dialog=document.createElement('dialog');
   dialog.className='rx-dialog';
+  dialog.setAttribute('aria-label','Search ROVIONIX');
   dialog.innerHTML='<div class="rx-dialog-head"><h2>Search ROVIONIX</h2><button type="button" class="rx-search" aria-label="Close search">Close</button></div><input type="search" aria-label="Search pages" placeholder="Search services, insights…"><ul class="rx-results" aria-live="polite"></ul>';
   document.body.append(dialog);
   const input=dialog.querySelector('input'), results=dialog.querySelector('ul');
