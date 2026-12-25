@@ -31,6 +31,10 @@
     document.querySelector('#sector-label').textContent=label;
     document.querySelector('#sector-title').textContent=title;
     document.querySelector('#sector-description').textContent=description;
+    const industryImages=['retail','education','professional','manufacturing'];
+    const industryPages=['industry-retail','industry-education','industry-professional','industry-manufacturing'];
+    document.querySelector('#sector-image').src='/images/'+industryImages[Number(button.dataset.sector)]+'.jpg';
+    document.querySelector('#sector-detail').href='/'+industryPages[Number(button.dataset.sector)];
     document.querySelector('#sector-contact').href='/contact?topic='+encodeURIComponent(label);
   }));
   document.querySelectorAll('[data-filter]').forEach(button => button.addEventListener('click', () => {
@@ -46,6 +50,10 @@
     ['Website development','/website-development','How it works ROVIONIX'],
     ['Website hosting','/website-hosting','How it works ROVIONIX'],
     ['Ongoing support','/ongoing-support','How it works ROVIONIX'],
+    ['Retail & commerce','/industry-retail','Industry guide'],
+    ['Education & training','/industry-education','Industry guide'],
+    ['Professional services','/industry-professional','Industry guide'],
+    ['Manufacturing & B2B','/industry-manufacturing','Industry guide'],
     ['Home','/','ROVIONIX IT solutions website design development hosting'],
     ['Services','/services','Website design development hosting support'],
     ['Industries','/industries','Retail education training professional services manufacturing B2B'],

@@ -105,3 +105,21 @@ header.rx-header{position:sticky;top:0}
 .rx-related a:hover{text-decoration:underline}
 @media(max-width:900px){.rx-process-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.rx-includes,.rx-process-grid{grid-template-columns:1fr}}
+.rx-card-photo,.rx-photo,.rx-sector-photo img{display:block;width:100%;object-fit:cover}
+.rx-card-photo{height:190px}
+.rx-service-card>a{overflow:hidden;padding:0 0 22px}
+.rx-service-card .rx-card-photo{height:155px;margin-bottom:18px}
+.rx-service-card>a>:not(.rx-card-photo){margin-left:22px;margin-right:22px}
+.rx-service-card .rx-service-link{padding-top:14px}
+.rx-card .rx-card-photo{height:190px}
+.rx-feature-photo{margin:32px auto 0;overflow:hidden;border-radius:18px}
+.rx-feature-photo .rx-photo{height:clamp(210px,36vw,440px)}
+.rx-reading{max-width:800px}
+.rx-reading h2{font:750 clamp(28px,4vw,44px)/1.15 system-ui;color:#102745}
+.rx-reading p,.rx-article p{font:16px/1.75 system-ui;color:#405b76}
+.rx-sector-panel{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center;gap:24px}
+.rx-sector-photo{overflow:hidden;border-radius:12px}
+.rx-sector-photo img{height:clamp(180px,24vw,310px)}
+.rx-detail-link{display:inline-block;color:#0754ac;font-weight:700;padding:12px 12px 12px 0;text-underline-offset:3px}
+.rx-sector-panel .rx-cta{margin:5px 0}
+@media(max-width:700px){.rx-sector-panel{grid-template-columns:1fr}.rx-card-photo{height:180px}}
